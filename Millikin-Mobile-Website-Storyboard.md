@@ -20,5 +20,5 @@ The main function of the Academic Support Page and the Peer Tutoring page, is to
 ***
 
 ## Pages with Items Added or Removed
-1. **Academic Support Page and Peer Tutoring Page" 
+1. **Academic Support Page and Peer Tutoring Page"**
 > * Contact Information located at the bottom banner of the page, replaced with a link. 
